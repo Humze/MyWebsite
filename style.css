@@ -1,13 +1,33 @@
 body{
+    background-image: url("imgs/topography.jpg");
     
-    max-width: 600px;
-    margin: 0 auto;
-    background: linear-gradient(lightskyblue,lightsalmon);
     min-height: 100vh;
-
 }
 
 p{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: black;
+    
+}
+
+img {
+  margin: 0px;
+  height: auto;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 8px;
+  max-width: 60%;
+}
+
+section{
+    
+    width: 40%;
+    float: left;
+    text-align: center;
+
+}
+
+aside{
+    width: 20%;
+    float: left;
+    text-align: center;
 }
