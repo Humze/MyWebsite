@@ -1,0 +1,13 @@
+body{
+    
+    max-width: 600px;
+    margin: 0 auto;
+    background: linear-gradient(lightskyblue,lightsalmon);
+    min-height: 100vh;
+
+}
+
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: black;
+}
