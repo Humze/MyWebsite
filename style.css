@@ -2,7 +2,7 @@ body{
     
     background-image: url("imgs/topography.jpg");
     min-height: 100vh;
-    max-width: 50%;
+    max-width: 60%;
     margin: 0 auto;
     
     
@@ -11,6 +11,7 @@ header, h1, h2, h3{
     border: 3px solid black;
     padding: 10px;
     background-color: aliceblue;
+    
     
 }
 p{
@@ -30,7 +31,7 @@ img {
 section{
     
     width: 40%;
-    min-height: 100vh;
+    margin-top: 0px;
     float: left;
     text-align: center;
     background-color:darkolivegreen;
@@ -39,16 +40,18 @@ section{
 }
 
 aside{
+    
     width: 30%;
-    min-height: 100vh;
+    
     float: left;
     text-align: center;
     background-color:darkolivegreen;
 }
 
 article{
+    
     width: 30%;
-    min-height: 100vh;
+    
     float: left;
     text-align: center;
     background-color:darkolivegreen;
@@ -59,7 +62,7 @@ article{
     display: flex;           
     justify-content: center;
     align-items: flex-start;
-    box-shadow: 0 4px 8px 0 rgba(255, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
     
 }
 
