@@ -9,7 +9,7 @@ body{
 }
 header, h1, h2, h3{
     border: 3px solid black;
-    padding: 10px;
+    margin: 0px;
     background-color: aliceblue;
     
     
@@ -34,7 +34,7 @@ section{
     margin-top: 0px;
     float: left;
     text-align: center;
-    background-color:darkolivegreen;
+    background-color: lightyellow;
     
 
 }
@@ -45,7 +45,7 @@ aside{
     
     float: left;
     text-align: center;
-    background-color:darkolivegreen;
+    background-color: lightyellow;
 }
 
 article{
@@ -54,11 +54,11 @@ article{
     
     float: left;
     text-align: center;
-    background-color:darkolivegreen;
+    background-color: lightyellow;
 }
 
 .centerwrapper{
-    position: ;
+    border: 4px dotted black;
     display: flex;           
     justify-content: center;
     align-items: flex-start;
