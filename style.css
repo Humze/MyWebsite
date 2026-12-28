@@ -1,8 +1,10 @@
 body{
-    
-    background-image: url("imgs/topography.jpg");
+    display: flex;
+    align-items: center;
+    align-content: center;
+    background-color: black;
     min-height: 100vh;
-    max-width: 60%;
+    max-width: 100%;
     margin: 0 auto;
     
     
@@ -16,53 +18,7 @@ header, h1, h2, h3{
 }
 p{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: black;
-    
-}
-
-img {
-  margin: 0px;
-  height: auto;
-  box-shadow: 0 4px 8px 0 rgba(255, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-  border-radius: 8px;
-  max-width: 100%;
-}
-
-section{
-    
-    width: 40%;
-    margin-top: 0px;
-    float: left;
-    text-align: center;
-    background-color: lightyellow;
-    
-
-}
-
-aside{
-    
-    width: 30%;
-    
-    float: left;
-    text-align: center;
-    background-color: lightyellow;
-}
-
-article{
-    
-    width: 30%;
-    
-    float: left;
-    text-align: center;
-    background-color: lightyellow;
-}
-
-.centerwrapper{
-    border: 4px dotted black;
-    display: flex;           
-    justify-content: center;
-    align-items: flex-start;
-
+    color: rgb(255, 255, 255);
     
 }
 
