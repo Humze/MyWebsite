@@ -2,7 +2,7 @@ body{
     width: 70%;
     margin: 0 auto;
     min-height: 100vh;
-    background-color: black;
+    background-color: blanchedalmond;
     
     
     
@@ -10,8 +10,8 @@ body{
 header, h1, h2, h3{
     
     
-    margin: 0px;
-    background-color: rgb(255, 255, 255);
+    margin: 3px;
+    background-color: darkolivegreen;
     text-align: center;
     padding: 10px;
     
@@ -20,8 +20,9 @@ header, h1, h2, h3{
 p{  
     text-align: center;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: rgb(145, 255, 0);
+    color:darkred;
     margin: 10px;
+    border: 3px dotted black;
 }
 
 .centerwrapper{
@@ -44,4 +45,9 @@ p{
 .bottomright{
     grid-column:3/4 ;
     grid-row:2/3 ;
+}
+
+.underconstruction{
+    position: relative;
+    left: 500px;
 }
