@@ -4,21 +4,28 @@ body{
     align-content: center;
     background-color: black;
     min-height: 100vh;
-    max-width: 100%;
+    max-width: 50%;
     margin: 0 auto;
     
     
 }
 header, h1, h2, h3{
-    border: 3px solid black;
+    border: 3px solid rgb(131, 0, 0);
     margin: 0px;
     background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
     
     
 }
 p{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: rgb(255, 255, 255);
+    color: rgb(145, 255, 0);
     
 }
 
+img{
+    width: 30%;
+    float: left;
+    
+}
